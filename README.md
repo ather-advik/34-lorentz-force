@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m lorentz_force "{"q":2,"E":[1,0,0],"v":[0,1,0],"B":[0,0,3]}"
+py -m lorentz_force '{"q":2,"E":[1,0,0],"v":[0,1,0],"B":[0,0,3]}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
