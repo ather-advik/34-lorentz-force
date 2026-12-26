@@ -2,7 +2,7 @@
 
 Compute nonrelativistic Lorentz force vector q(E+v cross B).
 
-Category: Physics. Experimental educational software; AI assistance was used.
+Category: Physics. Experimental educational software;
 
 ## Run
 
